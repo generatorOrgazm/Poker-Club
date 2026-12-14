@@ -1,4 +1,3 @@
-
 package ru.pokerclub.domain;
 
 public class Player {

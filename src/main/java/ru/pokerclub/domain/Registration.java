@@ -1,4 +1,3 @@
-
 package ru.pokerclub.domain;
 
 import java.time.LocalDateTime;
@@ -14,6 +13,12 @@ public class Registration {
         this.playerId = playerId;
         this.tournamentId = tournamentId;
         this.registeredAt = LocalDateTime.now();
+    }
+
+    public Registration(Long playerId, Long tournamentId, LocalDateTime registeredAt) {
+        this.playerId = playerId;
+        this.tournamentId = tournamentId;
+        this.registeredAt = registeredAt;
     }
 
     public Long getId() {

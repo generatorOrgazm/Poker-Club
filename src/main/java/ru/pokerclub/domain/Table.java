@@ -1,4 +1,3 @@
-
 package ru.pokerclub.domain;
 
 import ru.pokerclub.domain.enums.TableStatus;
